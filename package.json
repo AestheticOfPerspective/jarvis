@@ -1,0 +1,16 @@
+{
+  "name": "jarvis-ai",
+  "version": "1.0.0",
+  "description": "JARVIS AI Assistant for Fossnomade",
+  "main": "core/jarvis.js",
+  "scripts": {
+    "start": "node core/jarvis.js",
+    "telegram": "node core/telegram-bot.js",
+    "discord": "node core/discord-bot.js",
+    "voice": "node core/tts.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "discord.js": "^14.14.1"
+  }
+}
